@@ -1,10 +1,10 @@
 {
   "product": "GradePilot Professional",
-  "version": "0.19.16",
+  "version": "0.19.17",
   "channel": "stable",
-  "downloadUrl": "https://github.com/heimjustinr-tech/GradePilotUpdates/releases/download/v0.19.16/GradePilotProfessional.exe",
-  "sha256": "95F130110164494E98B7E79A76E15612132151A04F54F2D98008FCF0EA100F80",
+  "downloadUrl": "https://github.com/heimjustinr-tech/GradePilotUpdates/releases/download/v0.19.17/GradePilotProfessional.exe",
+  "sha256": "1915ABA017F69BE188C51EE14A4D4AB6C748F924E38CE26CC5BF0BF2D9E182FE",
   "fileName": "GradePilotProfessional.exe",
-  "releaseNotes": "GradePilot Professional 0.19.16",
-  "publishedUtc": "2026-12-08T03:22:05.3794407Z"
+  "releaseNotes": "GradePilot Professional 0.19.17",
+  "publishedUtc": "2026-12-08T03:51:00.8757520Z"
 }
